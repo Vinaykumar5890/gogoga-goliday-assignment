@@ -1,0 +1,342 @@
+/* Custom CSS for TON Web Page */
+
+/* Root variables for easier color/font management */
+:root {
+    --primary-color: #007bff; /* General accent color, adjust to exact blues/purples from image */
+    --dark-text: #333;
+    --light-text: #f8f9fa;
+    --bg-light: #f8f9fa; /* Lighter background for sections */
+    --bg-dark: #212529; /* Darker background for sections/footer */
+    --font-family-base: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-family-base);
+    line-height: 1.6;
+    color: var(--dark-text);
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Navbar Customizations */
+.navbar {
+    border-bottom: 1px solid #e9ecef;
+    background-color: #ffffff !important; /* Ensure white background as seen in image */
+}
+.navbar-brand img {
+    height: 28px; /* Adjusted to match the logo size in the image */
+    margin-right: 10px;
+}
+.navbar-nav .nav-link {
+    color: var(--dark-text) !important;
+    font-weight: 500;
+    margin-right: 20px;
+    transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #5a1aff !important; /* A purplish hue observed in some navigation/accents */
+}
+
+/* Hero Section Styling */
+.hero-section {
+    background-color: #ffffff; /* White background for hero */
+    padding: 80px 0;
+}
+.hero-section .text-section {
+    padding-right: 30px;
+}
+.hero-section h1 {
+    color: var(--dark-text);
+    font-size: 3.8rem;
+    line-height: 1.1;
+}
+.hero-section p.lead {
+    color: #555;
+    font-size: 1.25rem;
+}
+.hero-section .btn-dark {
+    background-color: #000;
+    border-color: #000;
+    font-weight: 600;
+    padding: 12px 30px; /* Slightly larger button */
+    transition: background-color 0.3s ease;
+}
+.hero-section .btn-dark:hover {
+    background-color: #333;
+    border-color: #333;
+}
+.hero-section .learn-more-text {
+    color: #666;
+    font-size: 0.95rem;
+    margin-top: 10px;
+}
+.hero-section .terminal-image {
+    max-width: 90%;
+    height: auto;
+    border-radius: 30px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: #000000;
+    transform: skew(-18deg);
+    box-shadow: 0 10px 20px -10px rgba(0,0,0,0.35); 
+    width: 100%;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--dark-text);
+}
+
+/* Training Section */
+.training-section {
+    background-color: #ffffff;
+    padding: 80px 0;
+}
+
+/* NEW: Styling for the training section hero image */
+.training-hero-image-container {
+    width: 100%;
+    height: 400px; /* Set a fixed height for the banner */
+    overflow: hidden;
+    margin-bottom: 3rem; /* Add some space below the image */
+}
+.training-hero-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the container without distortion */
+}
+
+.training-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: none;
+    background-color: #ffffff;
+    color: #ffffff;
+    display: flex;
+    flex-direction:row;
+    justify-content: end;
+    align-items: end;
+}
+.training-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.card-img-top {
+    background-image: url("https://i.ibb.co/jsTC3wg/Image-1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+
+}
+.card-img-top1{
+    background-image: url("https://i.ibb.co/ym5Jd7cD/Image-2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+
+}
+.card-img-top2{
+    background-image: url("https://i.ibb.co/2R1VZgW/Image-3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+
+}
+.training-card .card-body {
+     color: #ffffff; 
+    padding-top: 1.5rem; /* Consistent padding */
+}
+.training-card .card-title {
+    font-size: 1.3rem;
+
+}
+.training-card .duration {
+    font-weight: 600;/* Using the purplish accent */
+}
+.training-card .btn-outline-dark {
+    background-color: #ffffff;
+    color: var(--dark-text);
+    border-color: var(--dark-text);
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+    border-width: 0px;
+}
+.training-card .btn-outline-dark:hover {
+    background-color: var(--dark-text);
+    color: white;
+}
+/* Specific style for the "3 Lucky Winners" card */
+.lucky-winners-card {
+    background-color: #1a1a1a;
+    color: white;
+    min-height: 380px; /* Ensure similar height to other cards */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.lucky-winners-card img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Insights Section */
+.insights-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+.insights-section .section-title {
+    font-size: 2.8rem;
+    line-height: 1.2;
+}
+.insights-section p.lead {
+    font-size: 1.1rem;
+    color: #666;
+}
+.insights-section .img-fluid {
+    border-radius: 10px;
+}
+.insights-section .sales-report-overlay {
+    /* This can be used if you need text *on* the image but it's already part of Add Poster.jpg */
+}
+.insights-caption {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Accuracy & Traders Section with Video Background */
+.accuracy-traders-section {
+    background-color: var(--bg-dark); /* Fallback background color */
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden; /* Important for containing the video */
+    min-height: 500px; /* Minimum height for the section */
+    display: flex; /* To center content vertically */
+    align-items: center;
+    justify-content: center;
+}
+.accuracy-traders-section .background-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures video covers the entire section */
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    opacity: 0.4; /* Adjust transparency as needed */
+}
+.accuracy-traders-section .container {
+    position: relative;
+    z-index: 1; /* Ensures content is above the video */
+}
+.accuracy-traders-section h3.display-5 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.accuracy-traders-section p.lead {
+    font-size: 1.15rem;
+    color: #bbb;
+}
+.accuracy-traders-section .highlight-text {
+    color: #fff;
+    margin-top: 30px;
+    font-size: 1.8rem;
+}
+.brand-logos img {
+    filter: grayscale(100%) brightness(200%);
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+    height: 35px;
+}
+.brand-logos img:hover {
+    opacity: 1;
+}
+
+
+/* Footer */
+.footer {
+    background-color: var(--bg-dark);
+    color: #bbb;
+    padding: 25px 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+    .hero-section .text-section {
+        padding-right: 15px;
+        text-align: center;
+    }
+    .hero-section .terminal-image {
+        max-width: 80%;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    .training-card .card-img-top {
+        height: 180px;
+    }
+    .insights-section .section-title {
+        font-size: 2.2rem;
+    }
+    .accuracy-traders-section h3.display-5 {
+        font-size: 2.5rem;
+    }
+    .accuracy-traders-section p.lead {
+        font-size: 1rem;
+    }
+    .highlight-text {
+        font-size: 1.4rem !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hero-section {
+        padding: 50px 0;
+    }
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+    .navbar-nav .nav-link {
+        margin-right: 0;
+    }
+    .training-card {
+        margin-bottom: 20px;
+    }
+    .insights-section .section-title {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    .accuracy-traders-section h3.display-5 {
+        font-size: 2rem;
+    }
+    .highlight-text {
+        font-size: 1.2rem !important;
+    }
+    .brand-logos img {
+        height: 25px;
+    }
+}
